@@ -11,8 +11,7 @@ feature_label = diabetes_health_indicators_data['Diabetes_012']
 features_train, features_test, labels_train, labels_test = train_test_split(
     feature_matrix, feature_label, test_size=0.2, random_state=42)
 
-diabete_prediction_model = DecisionTreeClassifier(criterion = 'entropy',
-                                                  class_weight='balanced')
+diabete_prediction_model = DecisionTreeClassifier(criterion='entropy', class_weight='balanced', max_depth = 5)
 diabete_prediction_model.fit(features_train, labels_train)
 
 predicted_diabetes = diabete_prediction_model.predict(features_test)
