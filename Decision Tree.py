@@ -1,6 +1,7 @@
 import pandas as pd
 from sklearn.model_selection import train_test_split
 from sklearn.tree import DecisionTreeClassifier
+from sklearn.metrics import accuracy_score, classification_report, roc_auc_score
 
 diabetes_health_indicators_data = pd.read_csv("diabetes_012_health_indicators_BRFSS2015.csv")
 
@@ -14,3 +15,10 @@ diabete_prediction_model = DecisionTreeClassifier(criterion = 'entropy')
 diabete_prediction_model.fit(features_train, labels_train)
 
 predicted_diabetes = diabete_prediction_model.predict(features_test)
+
+print(f'Accuracy: {accuracy_score(labels_test, predicted_diabetes)}')
+print(classification_report(labels_test, predicted_diabetes))
+
+predicted_diabetes_probability = diabete_prediction_model.predict_proba(features_test)
+
+print(f"ROC AUC: {roc_auc_score(labels_test, predicted_diabetes_probability, multi_class='ovr')}")

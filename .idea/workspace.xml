@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Define and train model">
+    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Make predictions">
       <change beforePath="$PROJECT_DIR$/Decision Tree.py" beforeDir="false" afterPath="$PROJECT_DIR$/Decision Tree.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -86,7 +86,15 @@
       <option name="project" value="LOCAL" />
       <updated>1773773365624</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="Make predictions">
+      <option name="closed" value="true" />
+      <created>1773773573681</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1773773573681</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -94,14 +102,15 @@
     <MESSAGE value="Seperate features" />
     <MESSAGE value="Train test split" />
     <MESSAGE value="Define and train model" />
-    <option name="LAST_COMMIT_MESSAGE" value="Define and train model" />
+    <MESSAGE value="Make predictions" />
+    <option name="LAST_COMMIT_MESSAGE" value="Make predictions" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
       <breakpoints>
         <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
           <url>file://$PROJECT_DIR$/Decision Tree.py</url>
-          <line>10</line>
+          <line>11</line>
           <option name="timeStamp" value="1" />
         </line-breakpoint>
       </breakpoints>
