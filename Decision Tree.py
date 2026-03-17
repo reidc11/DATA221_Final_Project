@@ -13,3 +13,4 @@ features_train, features_test, labels_train, labels_test = train_test_split(
 diabete_prediction_model = DecisionTreeClassifier(criterion = 'entropy')
 diabete_prediction_model.fit(features_train, labels_train)
 
+predicted_diabetes = diabete_prediction_model.predict(features_test)
