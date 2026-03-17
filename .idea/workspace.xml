@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Make predictions">
-      <change beforePath="$PROJECT_DIR$/Decision Tree.py" beforeDir="false" afterPath="$PROJECT_DIR$/Decision Tree.py" afterDir="false" />
-    </list>
+    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Evalute model with accuracy, precision, recall, f1 sore, and ROC AUC" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -33,6 +31,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Python.Decision Tree.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "git-widget-placeholder": "master"
@@ -94,7 +93,15 @@
       <option name="project" value="LOCAL" />
       <updated>1773773573681</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="Evalute model with accuracy, precision, recall, f1 sore, and ROC AUC">
+      <option name="closed" value="true" />
+      <created>1773774051989</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1773774051989</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -103,7 +110,8 @@
     <MESSAGE value="Train test split" />
     <MESSAGE value="Define and train model" />
     <MESSAGE value="Make predictions" />
-    <option name="LAST_COMMIT_MESSAGE" value="Make predictions" />
+    <MESSAGE value="Evalute model with accuracy, precision, recall, f1 sore, and ROC AUC" />
+    <option name="LAST_COMMIT_MESSAGE" value="Evalute model with accuracy, precision, recall, f1 sore, and ROC AUC" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
