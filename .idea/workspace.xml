@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Load dataset">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Seperate features">
       <change beforePath="$PROJECT_DIR$/Decision Tree.py" beforeDir="false" afterPath="$PROJECT_DIR$/Decision Tree.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -63,11 +62,20 @@
       <option name="project" value="LOCAL" />
       <updated>1773772558382</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="Seperate features">
+      <option name="closed" value="true" />
+      <created>1773773014708</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1773773014708</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="Load dataset" />
-    <option name="LAST_COMMIT_MESSAGE" value="Load dataset" />
+    <MESSAGE value="Seperate features" />
+    <option name="LAST_COMMIT_MESSAGE" value="Seperate features" />
   </component>
 </project>
