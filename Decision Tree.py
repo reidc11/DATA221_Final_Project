@@ -11,34 +11,19 @@ feature_label = diabetes_health_indicators_data['Diabetes_012']
 features_train, features_test, labels_train, labels_test = train_test_split(
     feature_matrix, feature_label, test_size=0.2, random_state=42)
 
-diabete_prediction_model = DecisionTreeClassifier(criterion='entropy', class_weight='balanced', max_depth = 5)
+diabete_prediction_model = DecisionTreeClassifier(criterion='entropy', class_weight='balanced', max_depth=3)
 diabete_prediction_model.fit(features_train, labels_train)
 
 predicted_diabetes = diabete_prediction_model.predict(features_test)
-
-# Test and Training Accuracy
-test_accuracy = accuracy_score(labels_test, predicted_diabetes)
-print(f'Test Accuracy: {test_accuracy}')
-
-train_accuracy = accuracy_score(labels_train, diabete_prediction_model.predict(features_train))
-print(f'Training Accuracy: {train_accuracy}')
-
-print(classification_report(labels_test, predicted_diabetes))
-
 predicted_diabetes_probability = diabete_prediction_model.predict_proba(features_test)
 
-print(f"ROC AUC: {roc_auc_score(labels_test, predicted_diabetes_probability, multi_class='ovr')}")
+print("--- Accuracy ---")
+print(f"Training Accuracy : {accuracy_score(labels_train, diabete_prediction_model.predict(features_train)):.4f}")
+print(f"Test Accuracy     : {accuracy_score(labels_test, predicted_diabetes):.4f}")
 
-# Check for missing values
-# print("Missing Values:")
-# print(diabetes_health_indicators_data.isnull().sum())
+print("\n--- Classification Report ---")
+print(classification_report(labels_test, predicted_diabetes,
+      target_names=['Non-Diabetic', 'Pre-Diabetic', 'Diabetic']))
 
-# Check for duplicates
-# print("\nDuplicates:")
-# print(diabetes_health_indicators_data.duplicated().sum())
-
-# Check data types
-# print("\nData Types:")
-# print(diabetes_health_indicators_data.dtypes)
-#
-# print(diabetes_health_indicators_data.shape)
+print("--- ROC-AUC ---")
+print(f"ROC AUC: {roc_auc_score(labels_test, predicted_diabetes_probability, multi_class='ovr'):.4f}")
