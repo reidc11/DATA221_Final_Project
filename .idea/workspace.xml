@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Add class_weight to DecisionTreeClassifier">
+    <list default="true" id="3c2e6a81-b79f-4658-8ff5-66e1654316f5" name="Changes" comment="Add max_depth to DecisionTreeClassifier">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Decision Tree.py" beforeDir="false" afterPath="$PROJECT_DIR$/Decision Tree.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -111,7 +112,15 @@
       <option name="project" value="LOCAL" />
       <updated>1773774272189</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="Add max_depth to DecisionTreeClassifier">
+      <option name="closed" value="true" />
+      <created>1773774443983</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1773774443983</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -122,7 +131,8 @@
     <MESSAGE value="Make predictions" />
     <MESSAGE value="Evalute model with accuracy, precision, recall, f1 sore, and ROC AUC" />
     <MESSAGE value="Add class_weight to DecisionTreeClassifier" />
-    <option name="LAST_COMMIT_MESSAGE" value="Add class_weight to DecisionTreeClassifier" />
+    <MESSAGE value="Add max_depth to DecisionTreeClassifier" />
+    <option name="LAST_COMMIT_MESSAGE" value="Add max_depth to DecisionTreeClassifier" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>
